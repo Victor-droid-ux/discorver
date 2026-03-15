@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 88 88">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #000;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M49,39.9l19.3-22.5h-4.6l-16.8,19.5-13.4-19.5h-15.4l20.2,29.5-20.2,23.5h4.6l17.7-20.6,14.1,20.6h15.4l-21-30.5h0ZM42.7,47.2l-2-2.9-16.3-23.3h7l13.1,18.8,2,2.9,17.1,24.5h-7l-13.9-20h0Z"/>
+</svg>
