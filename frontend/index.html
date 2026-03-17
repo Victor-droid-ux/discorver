@@ -1915,7 +1915,9 @@ $("a, button, input, li, div, span").on("click", function (e) {
 <script>
 (function () {
   'use strict';
-  var API_BASE = 'http://163.245.221.130/api';
+  var API_BASE = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
+  ? 'http://localhost:5000/api'
+  : 'http://discorver.org/api';
 
   // ── State ─────────────────────────────────────────────────────────────────
   var _loginId  = '';   // username kept across steps
